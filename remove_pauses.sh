@@ -1,4 +1,5 @@
 #!/usr/bin/env sh
+# Stolen from https://gist.github.com/hannesfrank/35f4472c8294ddeb26055672d2114bd9
 # Removes beamer overlay pages, keeping the last page of each frame.
 # Requires: pdftk-java
 
